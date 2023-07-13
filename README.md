@@ -26,12 +26,19 @@ MQL5 Files - Source code to use in MetaTrader 5 Expert Advisor
 
 ## Usefull Links
 
-```bash
+
 Easy direct connection to any Metatrader 4 - Selfhosted MT4 API
-https://nobleskies.gumroad.com/l/mt4-api
 [https://nobleskies.gumroad.com/l/mt4-api](https://nobleskies.gumroad.com/l/mt4-api)
-```
-[https://nobleskies.gumroad.com/l/mt4-api](https://nobleskies.gumroad.com/l/mt4-api)
+
+
+MetaApi - Powerful cloud forex trading API for MetaTrader
+[https://metaapi.cloud/#features](https://metaapi.cloud/#features)
+
+
+MetaApi4 - Rest Examples to use DLL
+[https://mt4.mtapi.be/index.html](https://mt4.mtapi.be/index.html)
+
+
 
 
 
