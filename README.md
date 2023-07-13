@@ -7,6 +7,7 @@
 
 <p align="center">
 <img src="Assets/Logos/MT5.png"/>
+<img src="Assets/Logos/MT4.png"/>
 </p>
 
 
