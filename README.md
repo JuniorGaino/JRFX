@@ -1,8 +1,13 @@
 # Robots for MetaTrader Operations
 
-![Static Badge](https://img.shields.io/badge/Microsoft%20.NET%20/%20C%23%20/%20MAUI-234556)
+![Static Badge](https://img.shields.io/badge/C++%20/%20C%23%20-234556)
 
 
+
+
+<p align="center">
+<img src="Assets/Logos/MT5.png"/>
+</p>
 
 
 ## Installation
