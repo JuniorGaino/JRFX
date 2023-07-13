@@ -48,6 +48,10 @@ MetaApi - Powerful cloud forex trading API for MetaTrader
 MetaApi4 - Rest Examples to use DLL
 [https://mt4.mtapi.be/index.html](https://mt4.mtapi.be/index.html)
 
+Differences between MT4 and MT5
+[https://www.litefinance.org/blog/for-beginners/what-is-metatrader/metaquotes-languages-mql4-vs-mql5-difference-programming-tutorial/#:~:text=MQL4%20provides%2032%20buffers%20for,platform%20developers%20together%20with%20MetaTrader4.](https://www.litefinance.org/blog/for-beginners/what-is-metatrader/metaquotes-languages-mql4-vs-mql5-difference-programming-tutorial/#:~:text=MQL4%20provides%2032%20buffers%20for,platform%20developers%20together%20with%20MetaTrader4.)
+
+
 
 
 
