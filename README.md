@@ -8,8 +8,10 @@
 <p align="center">
 <img src="Assets/Logos/platform.png" /><br>
 
+<!--
 <img src="Assets/Logos/meta-trader5.png" width="200" height="200"/>
 <img src="Assets/Logos/MT4.png" width="200" height="200"/>
+-->
 </p>
 
 
