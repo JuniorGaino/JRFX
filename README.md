@@ -63,6 +63,12 @@ https://mt5.mtapi.be/index.html
 http://mtapi.online/2018/05/28/mt4-rest-api-documentation/
 
 
+https://mtapi.online/#features-7
+
+https://git.mtapi.be/root/mt4-net-api-trial
+https://git.mtapi.be/root/mt5-net-api-trial
+
+
 
 
 
