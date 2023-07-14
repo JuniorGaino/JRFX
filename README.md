@@ -52,6 +52,8 @@ Differences between MT4 and MT5
 [https://www.litefinance.org/blog/for-beginners/what-is-metatrader/metaquotes-languages-mql4-vs-mql5-difference-programming-tutorial/#:~:text=MQL4%20provides%2032%20buffers%20for,platform%20developers%20together%20with%20MetaTrader4.](https://www.litefinance.org/blog/for-beginners/what-is-metatrader/metaquotes-languages-mql4-vs-mql5-difference-programming-tutorial/#:~:text=MQL4%20provides%2032%20buffers%20for,platform%20developers%20together%20with%20MetaTrader4.)
 
 
+https://mtapi.io/csharp-grpc-example/
+
 
 
 
@@ -98,7 +100,7 @@ Please make sure to update tests as appropriate.
 ## Copyright
 
 ```bash
-Copyright © 1999-2023 by Visual Net
+Copyright  1999-2023 by Visual Net
 ```
 
 [Visual Net](https://visualnet.ddns.me/)
