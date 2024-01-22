@@ -1,0 +1,83 @@
+
+// Define EA parameters
+input double LotSize = 0.1;
+input int StopLoss = 30; // Stop loss in pips
+input int TakeProfit = 60; // Take profit in pips
+input int HedgeDistance = 10; // Distance between hedge orders in pips
+
+// Define global variables
+double accountBalance;
+int lastTradeType = 0; // 1 for buy, -1 for sell, 0 for no trade
+
+//+------------------------------------------------------------------+
+//| Expert initialization function                                   |
+//+------------------------------------------------------------------+
+int OnInit()
+  {
+   accountBalance = AccountBalance();
+   return(INIT_SUCCEEDED);
+  }
+//+------------------------------------------------------------------+
+//| Expert deinitialization function                                 |
+//+------------------------------------------------------------------+
+void OnDeinit(const int reason)
+  {
+   // Deinitialization code
+  }
+//+------------------------------------------------------------------+
+//| Expert tick function                                             |
+//+------------------------------------------------------------------+
+void OnTick()
+  {
+   double currentBalance = AccountBalance();
+   if (currentBalance > accountBalance) {
+       // Profit, close all trades
+       CloseAllTrades();
+       // Place a hedge trade in the opposite direction
+       if (lastTradeType == 1) {
+           PlaceSellOrder(LotSize);
+       } else if (lastTradeType == -1) {
+           PlaceBuyOrder(LotSize);
+       }
+   } else if (currentBalance < accountBalance) {
+       // Loss, close all trades
+       CloseAllTrades();
+       // Place a trade in the same direction
+       if (lastTradeType == 1) {
+           PlaceBuyOrder(LotSize);
+       } else if (lastTradeType == -1) {
+           PlaceSellOrder(LotSize);
+       }
+   }
+   accountBalance = currentBalance;
+  }
+
+// Function to place a buy order
+void PlaceBuyOrder(double lotSize)
+{
+   int ticket = OrderSend(Symbol(), OP_BUY, lotSize, MarketInfo(Symbol(), MODE_ASK), 3, 0, 0, "", 0, clrNONE);
+   if (ticket > 0) {
+       lastTradeType = 1;
+       OrderSend(Symbol(), OP_SELL, lotSize, MarketInfo(Symbol(), MODE_BID), 3, 0, 0, "", 0, clrNONE);
+   }
+}
+
+// Function to place a sell order
+void PlaceSellOrder(double lotSize)
+{
+   int ticket = OrderSend(Symbol(), OP_SELL, lotSize, MarketInfo(Symbol(), MODE_BID), 3, 0, 0, "", 0, clrNONE);
+   if (ticket > 0) {
+       lastTradeType = -1;
+       OrderSend(Symbol(), OP_BUY, lotSize, MarketInfo(Symbol(), MODE_ASK), 3, 0, 0, "", 0, clrNONE);
+   }
+}
+
+// Function to close all open trades
+void CloseAllTrades()
+{
+   int totalOrders = OrdersTotal();
+   for (int i = 0; i < totalOrders; i++) {
+       OrderSelect(i, SELECT_BY_POS, MODE_TRADES);
+       OrderClose(OrderSend(Symbol(), OPPOSITE, OrderLots(), OrderClosePrice(), 3, clrNONE);
+   }
+}
