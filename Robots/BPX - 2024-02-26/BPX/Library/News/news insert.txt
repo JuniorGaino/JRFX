@@ -1,0 +1,57 @@
+news insert
+
+include
+#include "Library/DSNews.mqh"
+
+input group "CONTROLE FILTRO DE NOTICIAS"
+input bool iUseNews = false; //Ativar Filtro de noticia
+input int      LowIndentBefore     = 15; //Minutos Antes
+input int      LowIndentAfter      = 15; //Minutos Depois
+input bool     LowNews             = true; //Noticia baixo nivel
+input bool     MidleNews           = true;//Noticia medio nivel
+input bool     HighNews            = true;//Noticia alto nivel
+input string    iPar1 ="EUR";//Par de Moeda 1
+input string    iPar2 ="USD";//Par de Moeda 2
+input string    iPar3 ="CHF";//Par de Moeda 3
+input string    iPar4 ="GBP";//Par de Moeda 4
+input string    iPar5 ="JPY";//Par de Moeda 5
+
+
+ontick
+
+  /*  Check News   */
+   bool trade=true;
+   if(!iUseNews)
+     {
+      trade=true;
+      TextDisplay ="desativado";
+     }
+   else
+     {
+      switch(CheckNewsDSTrade(LowIndentBefore,LowIndentAfter,HighNews,MidleNews,LowNews))
+        {
+         case  noNews:
+            trade=true;
+            TextDisplay= "Sem Notícias";
+            break;
+         case  lowNews:
+            TextDisplay= "Notícias de baixo impacto";
+            trade=false;
+            break;
+         case  mediumNews:
+            TextDisplay= "Notícias de médio  impacto";
+            trade=false;
+            break;
+         case  highNews:
+            TextDisplay= "Notícias de alto impacto";
+            trade=false;
+            break;
+         default:
+            break;
+        }
+     }
+
+   if(trade)  //no news true
+     {
+
+     }
