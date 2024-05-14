@@ -1,0 +1,27 @@
+{
+  "version": 2,
+  "dgSpecHash": "GvK3hV5V2+Pkr3dIo6VsNf11RpOxPNL5976qpGbB4FqwXT3u/UYpXH5Cj93mtZ079KWW7rMxVUJkmEPltxqadw==",
+  "success": false,
+  "projectFilePath": "C:\\Users\\iglesias\\Desktop\\TradeClient\\Examples.TradeClient.csproj",
+  "expectedPackageFiles": [],
+  "logs": [
+    {
+      "code": "NU1104",
+      "level": "Error",
+      "message": "Unable to find project 'C:\\Users\\iglesias\\QuickFIXn\\QuickFix.csproj'. Check that the project reference is valid and that the project file exists.",
+      "libraryId": "C:\\Users\\iglesias\\QuickFIXn\\QuickFix.csproj",
+      "targetGraphs": [
+        "net6.0"
+      ]
+    },
+    {
+      "code": "NU1104",
+      "level": "Error",
+      "message": "Unable to find project 'C:\\Users\\iglesias\\Messages\\FIX44\\QuickFix.FIX44.csproj'. Check that the project reference is valid and that the project file exists.",
+      "libraryId": "C:\\Users\\iglesias\\Messages\\FIX44\\QuickFix.FIX44.csproj",
+      "targetGraphs": [
+        "net6.0"
+      ]
+    }
+  ]
+}
